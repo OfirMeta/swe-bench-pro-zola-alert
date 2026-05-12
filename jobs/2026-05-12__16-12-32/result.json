@@ -1,0 +1,28 @@
+{
+    "id": "9d793cb4-81f3-40ed-bafd-0dc090ae3fc5",
+    "started_at": "2026-05-12T16:12:32.195345",
+    "finished_at": "2026-05-12T16:12:43.411559",
+    "n_total_trials": 1,
+    "stats": {
+        "n_trials": 1,
+        "n_errors": 1,
+        "evals": {
+            "oracle__adhoc": {
+                "n_trials": 0,
+                "n_errors": 1,
+                "metrics": [
+                    {
+                        "mean": 0.0
+                    }
+                ],
+                "pass_at_k": {},
+                "reward_stats": {},
+                "exception_stats": {
+                    "RewardFileNotFoundError": [
+                        "alert-shortcode__UHfBpvB"
+                    ]
+                }
+            }
+        }
+    }
+}

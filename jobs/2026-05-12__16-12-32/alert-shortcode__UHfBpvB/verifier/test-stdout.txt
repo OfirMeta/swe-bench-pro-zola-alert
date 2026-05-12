@@ -1,0 +1,23 @@
+=========================================
+Testing Alert Shortcode Implementation
+=========================================
+Using code directory: .
+Testing: Alert shortcode template exists... [0;32mPASS[0m
+Testing: Template has alert div... [0;32mPASS[0m
+Testing: Template has alert-content div... [0;32mPASS[0m
+Testing: Template uses markdown filter... [0;32mPASS[0m
+Testing: Template uses safe filter... [0;32mPASS[0m
+Testing: Template has type parameter... [0;32mPASS[0m
+Testing: Template handles title conditionally... [0;32mPASS[0m
+Testing: Template has default type... [0;32mPASS[0m
+
+=========================================
+Test Summary
+=========================================
+Tests passed: [0;32m8[0m
+Tests failed: [0;31m0[0m
+DEBUG: About to write reward file. TESTS_FAILED=0
+DEBUG: Current directory: /app
+
+[0;32mAll tests passed![0m
+/tests/test.sh: line 111: /workspace/reward.txt: No such file or directory

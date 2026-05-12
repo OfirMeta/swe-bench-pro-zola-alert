@@ -1,0 +1,2 @@
+No valid tests/config.json — skipping baseline verification
+Trial alert-shortcode__UHfBpvB failed: No reward file found at /Users/ofirz/swe-bench-zola-tasks/alert-shortcode/jobs/2026-05-12__16-12-32/alert-shortcode__UHfBpvB/verifier/reward.txt or /Users/ofirz/swe-bench-zola-tasks/alert-shortcode/jobs/2026-05-12__16-12-32/alert-shortcode__UHfBpvB/verifier/reward.json

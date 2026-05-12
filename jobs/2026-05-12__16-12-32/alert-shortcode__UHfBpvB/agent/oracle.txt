@@ -1,0 +1,2 @@
+Alert shortcode template created successfully
+Solution applied successfully

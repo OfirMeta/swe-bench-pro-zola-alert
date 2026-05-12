@@ -1,0 +1,20 @@
+[task]
+name = "codimango/zola-alert-shortcode"
+description = "Implement alert shortcode for styled callout boxes in Zola static site generator"
+difficulty = "medium"
+allow_internet = true
+
+[environment]
+dockerfile = "environment/Dockerfile"
+
+[solution]
+script = "solution/solve.sh"
+
+[tests]
+script = "tests/test.sh"
+timeout = 300
+
+[metadata]
+language = "rust"
+category = "feature"
+component = "markdown"
